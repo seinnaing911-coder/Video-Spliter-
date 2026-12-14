@@ -1,6 +1,6 @@
-# ClipFive Video Splitter
+# Video-Spliter-
 
-Streamlit app that splits an uploaded video into five-minute parts and lets you download each MP4 or one ZIP archive.
+ClipFive is a Streamlit app that splits an uploaded video into five-minute parts and lets you download each MP4 or one ZIP archive.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ Open `http://localhost:8501`.
 
 ## Deploy from GitHub
 
-Push this folder to a GitHub repository. On Streamlit Community Cloud, select the repository and set the main file to `app.py`. The included `packages.txt` installs FFmpeg on supported deployments.
+On Streamlit Community Cloud, select this repository, use the `main` branch, and set the main file to `app.py`. The included `packages.txt` installs FFmpeg on supported deployments.
 
 ## Notes
 
